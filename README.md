@@ -67,9 +67,9 @@ Bike_Sharing_Demand_Project/
 ├── notebooks/
 │   └── bike_sharing_analysis.ipynb
 │
-├── models/
-│   ├── bike_sharing_model.pkl
-│   └── feature_columns.pkl
+    models/
+    feature_columns.pkl
+    bike_sharing_model.pkl (stored locally; excluded from GitHub due to file size) 
 │
 ├── dashboard/
 │   └── app.py
